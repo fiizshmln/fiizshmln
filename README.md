@@ -1,11 +1,9 @@
 ## Hi there 👋
 
-
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/fiizshmln/tank.battle/output/tank-battle-dark.gif">
   <img alt="Pixel tank battle" src="https://raw.githubusercontent.com/fiizshmln/tank.battle/output/tank-battle.gif" width="100%">
 </picture>
-
 
 <!--
 **fiizshmln/fiizshmln** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
